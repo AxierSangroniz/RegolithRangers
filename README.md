@@ -40,5 +40,5 @@ Esta es una versión de prueba en desarrollo. El ZIP incluye las condiciones de 
 **SHA-256 del ZIP de la R29**
 
 ```text
-4be9c6dba9938f1e3a76fc838de1f30d0a5a51f2592902b1fb00721d8d59f2c7
+dde72d4cccf39378d1e7b822b8045a77088425fe6c4cf140efd591e0ba7d49a6
 ```
