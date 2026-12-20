@@ -1,89 +1,120 @@
+<h1 align="center">Regolith Rangers</h1>
 <p align="center">
-  <img src="imagenes/portada.png" width="100%" alt="Regolith Rangers. Ilustración del Ranger fundiendo el hielo frente a la estación de Marte.">
-  <br><sub>Ilustración de portada · Regolith Rangers</sub>
+  <strong>Prueba gratuita R49 · Windows x64 · 192 MB</strong><br>
+  <a href="https://github.com/AxierSangroniz/RegolithRangers/releases/download/r49/RegolithRangers-R49-Windows-x64.zip"><strong>Descargar el juego</strong></a> · <a href="#primeros-pasos">Cómo empezar</a> · <a href="#controles">Controles</a> · <a href="https://github.com/AxierSangroniz/RegolithRangers/releases/tag/r49">Ver la versión</a>
 </p>
 
-<h2 align="center"><a href="https://github.com/AxierSangroniz/RegolithRangers/releases/download/r29/RegolithRangers-R29-Windows-x64.zip">Descargar para Windows x64</a></h2>
 <p align="center">
-  <strong>Prueba gratuita R29</strong> · ZIP de 186 MB · Teclado
-  <br><a href="#cómo-jugar">Cómo jugar</a> · <a href="#controles">Controles</a> · <a href="https://github.com/AxierSangroniz/RegolithRangers/releases">Versiones</a>
+  <a href="https://github.com/AxierSangroniz/RegolithRangers/releases/download/r49/RegolithRangers-R49-Windows-x64.zip"><img src="imagenes/r49/expedicion.png" width="100%" alt="El Ranger, el rover, los dos robots terrestres y el dron ante la estación marciana"></a>
+  <br><sub>Ilustración promocional de la expedición</sub>
 </p>
 
-Empiezas a pie, con una herramienta térmica y un depósito de 120 litros. A cada pasada, el hielo azul deja al descubierto el suelo rojo de Marte. Vende el agua en la estación y decide dónde invertir tus primeros créditos. ¿Mejoras el equipo del Ranger o ahorras para el rover?
+**¿Qué harías con los primeros litros de agua de Marte?** Empiezas a pie, con un secador térmico y un depósito de 120 litros. Funde el hielo, vuelve a la estación y vende el agua. Con los primeros créditos puedes mejorar el equipo del Ranger o ahorrar para un rover.
 
-## Capturas reales de la R29
+En la R49 puedes seguir conduciendo más allá de los primeros 100 metros. Limpia sectores para ganar créditos, coloca tuberías y depósitos donde los necesites y organiza una flota de hasta **100 robots y drones en total**.
 
-Recorre un sector de 100 metros y monta una red de recogida con dos robots y un dron. Abre cualquier captura para verla a tamaño completo.
+## El equipo de la expedición
+
+Diez vistas animadas de los modelos 3D del juego. Pulsa sobre cualquiera para verla en grande.
 
 <table>
   <tr>
-    <td width="50%" align="center"><a href="imagenes/ranger.png"><img src="imagenes/ranger.png" width="100%" alt="El Ranger abre una franja en el hielo con el proyector infrarrojo"></a><br><strong>Derrite el hielo a pie</strong></td>
-    <td width="50%" align="center"><a href="imagenes/rover.png"><img src="imagenes/rover.png" width="100%" alt="El rover usa su cabezal térmico junto a una tubería de agua"></a><br><strong>Recoge agua con el rover</strong></td>
+    <td align="center" width="50%"><a href="imagenes/r49/ranger.gif"><img src="imagenes/r49/ranger.gif" width="100%" alt="El Ranger con traje blanco, protecciones rojas y visor de cristal"></a><br><strong>Ranger</strong><br><sub>A pie, cada pasada deja al descubierto el suelo rojo de Marte.</sub></td>
+    <td align="center" width="50%"><a href="imagenes/r49/rover.gif"><img src="imagenes/r49/rover.gif" width="100%" alt="Rover con cuatro focos y un cabezal de deshielo segmentado"></a><br><strong>Rover</strong><br><sub>Amplía el cabezal delantero para recoger más hielo en cada pasada.</sub></td>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="imagenes/estacion.png"><img src="imagenes/estacion.png" width="100%" alt="Estación modular con la red de tuberías conectada a sus paredes"></a><br><strong>Conecta la estación a la red</strong></td>
-    <td width="50%" align="center"><a href="imagenes/taller.png"><img src="imagenes/taller.png" width="100%" alt="El Ranger frente a la consola del rover y al globo holográfico del taller"></a><br><strong>Mejora tu equipo en el taller</strong></td>
+    <td align="center" width="50%"><a href="imagenes/r49/robot-de-barrido.gif"><img src="imagenes/r49/robot-de-barrido.gif" width="100%" alt="Robot de barrido circular visto desde todos los ángulos"></a><br><strong>B1 · Robot de deshielo</strong><br><sub>Sus cepillos trabajan a ras del hielo.</sub></td>
+    <td align="center" width="50%"><a href="imagenes/r49/robot-termico.gif"><img src="imagenes/r49/robot-termico.gif" width="100%" alt="Robot terrestre de cuatro ruedas con rejilla térmica frontal"></a><br><strong>B2 · Robot de aire caliente</strong><br><sub>Recorre el sector con su propio depósito de agua.</sub></td>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="imagenes/robot.png"><img src="imagenes/robot.png" width="100%" alt="Un robot de cuatro ruedas funde la capa de hielo con su rejilla térmica"></a><br><strong>Pon a trabajar a los robots</strong></td>
-    <td width="50%" align="center"><a href="imagenes/dron.png"><img src="imagenes/dron.png" width="100%" alt="El dron ha vuelto a su plataforma junto al depósito exterior"></a><br><strong>El dron vuelve a descargar</strong></td>
+    <td align="center" width="50%"><a href="imagenes/r49/dron.gif"><img src="imagenes/r49/dron.gif" width="100%" alt="Dron autónomo con cuatro rotores y emisores de calor"></a><br><strong>Dron térmico</strong><br><sub>Derrite el hielo desde el aire y regresa a descargar.</sub></td>
+    <td align="center" width="50%"><a href="imagenes/r49/red-de-agua.gif"><img src="imagenes/r49/red-de-agua.gif" width="100%" alt="Un depósito conectado a un tramo curvo de tubería"></a><br><strong>Red de agua</strong><br><sub>Elige dónde colocar los depósitos y cómo llevar el agua hasta la base.</sub></td>
   </tr>
 </table>
 
-## Cómo jugar
+## Herramientas del Ranger
 
-1. [Descarga el ZIP del juego](https://github.com/AxierSangroniz/RegolithRangers/releases/download/r29/RegolithRangers-R29-Windows-x64.zip) y elige **Extraer todo** en el Explorador de Windows.
-2. Abre **`JUGAR.cmd`** en la carpeta extraída. Deja las carpetas `Engine` y `RegolithRangers` junto al lanzador.
-3. Camina hasta el hielo y mantén pulsada la **barra espaciadora**. Vuelve a la estación y pulsa **E** para vender el agua. Acércate a una máquina del taller y pulsa **K** para comprar mejoras.
+Empiezas con el secador térmico. Entre los seis equipos que puedes usar también hay un deshelador de contacto y estas cuatro herramientas.
 
-**Pulsa F5 antes de salir.** Recupera tu partida con **F9**. La encontrarás en `%LOCALAPPDATA%\RegolithRangers\R29\Saved`.
+<table>
+  <tr>
+    <td align="center" width="50%"><a href="imagenes/r49/pistola-termica.gif"><img src="imagenes/r49/pistola-termica.gif" width="100%" alt="Pistola de aire caliente con empuñadura y boquilla circular"></a><br><strong>Pistola de aire caliente</strong><br><sub>Dirige el calor con una boquilla compacta.</sub></td>
+    <td align="center" width="50%"><a href="imagenes/r49/soplador.gif"><img src="imagenes/r49/soplador.gif" width="100%" alt="Soplador térmico de dos asas y boca rectangular"></a><br><strong>Soplador industrial</strong><br><sub>Abre una franja con su salida de aire horizontal.</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><a href="imagenes/r49/infrarrojos.gif"><img src="imagenes/r49/infrarrojos.gif" width="100%" alt="Proyector con panel emisor de infrarrojos naranja"></a><br><strong>Proyector infrarrojo</strong><br><sub>Orienta el panel hacia la superficie que quieres fundir.</sub></td>
+    <td align="center" width="50%"><a href="imagenes/r49/bomba-de-calor.gif"><img src="imagenes/r49/bomba-de-calor.gif" width="100%" alt="Bomba de calor con asa superior y salida de calor inferior"></a><br><strong>Bomba de calor portátil</strong><br><sub>La última de las seis herramientas del Ranger.</sub></td>
+  </tr>
+</table>
 
-<details>
-<summary>Requisitos y ayuda para arrancar</summary>
+## Así se juega en la R49
 
-Necesitas Windows de 64 bits, una tarjeta compatible con Direct3D 11 y teclado. La prueba se abre en una ventana a 1920 × 1080 con un límite de 30 FPS. El juego incluye el motor necesario.
+Capturas reales en Unreal Engine. Sigue el recorrido del agua desde el hielo hasta la estación.
 
-Si faltan `MSVCP140.dll` o `VCRUNTIME140.dll`, instala el [redistribuible de Visual C++ x64 de Microsoft](https://aka.ms/vc14/vc_redist.x64.exe).
+<table>
+  <tr>
+    <td align="center" width="50%"><a href="imagenes/r49/calor.jpg"><img src="imagenes/r49/calor.jpg" width="100%" alt="El Ranger funde hielo junto a la tubería con la bomba de calor"></a><br><strong>Trabajo a pie</strong></td>
+    <td align="center" width="50%"><a href="imagenes/r49/cosecha.jpg"><img src="imagenes/r49/cosecha.jpg" width="100%" alt="El cabezal del rover derrite una franja de hielo"></a><br><strong>Recogida con el rover</strong></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><a href="imagenes/r49/vuelo.jpg"><img src="imagenes/r49/vuelo.jpg" width="100%" alt="Dron térmico en pleno vuelo sobre el hielo"></a><br><strong>Dron en vuelo</strong></td>
+    <td align="center" width="50%"><a href="imagenes/r49/descarga.jpg"><img src="imagenes/r49/descarga.jpg" width="100%" alt="Robot terrestre junto al depósito exterior de la red de agua"></a><br><strong>Punto de descarga</strong></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><a href="imagenes/r49/estacion.jpg"><img src="imagenes/r49/estacion.jpg" width="100%" alt="Vista exterior de la base con sus conexiones y su rampa"></a><br><strong>Estación marciana</strong></td>
+    <td align="center" width="50%"><a href="imagenes/r49/taller.jpg"><img src="imagenes/r49/taller.jpg" width="100%" alt="Máquinas de herramientas, mejoras y flota dentro de la estación"></a><br><strong>Taller de mejoras</strong></td>
+  </tr>
+</table>
 
-Si solo ves imágenes y documentos, has descargado el repositorio. Usa [el ZIP de Windows de la versión R29](https://github.com/AxierSangroniz/RegolithRangers/releases/download/r29/RegolithRangers-R29-Windows-x64.zip).
+## Primeros pasos
 
-</details>
+1. **[Descarga el ZIP para Windows x64](https://github.com/AxierSangroniz/RegolithRangers/releases/download/r49/RegolithRangers-R49-Windows-x64.zip)** y selecciona **Extraer todo**. Los archivos que GitHub llama *Source code* solo contienen la presentación.
+2. Abre **`JUGAR.cmd`** dentro de la carpeta extraída. Deja las carpetas `Engine` y `RegolithRangers` junto al lanzador.
+3. Acércate al hielo con **WASD** y mantén pulsado **Espacio**. La cámara se eleva y se centra al recoger. Al soltar la tecla, recuperas el ángulo anterior.
+4. Vuelve a la estación, pulsa **E** para vender el agua y abre la tienda con **Tab**. También puedes usar **K** junto a una máquina.
+5. Pulsa **F5** antes de salir. Al volver, pulsa **F9** para cargar tu partida.
 
 ## Controles
 
-| Tecla | Acción |
+| Acción | Teclas |
 | --- | --- |
-| W A S D · Flechas | Moverse y mirar |
-| Espacio · 1 a 6 | Usar la herramienta y cambiar de cabezal |
-| C · R | Cambiar de cámara y entrar o salir del rover |
-| K · Tab | Usar una máquina cercana y abrir la tienda |
-| Flechas · Enter · Esc | Elegir, confirmar y cerrar |
-| J | Consultar contratos |
-| E · F | Vender agua y transferirla |
-| G · P · Q | Gestionar tuberías, bombeo y tratamiento |
-| O | Activar o pausar los robots |
-| F5 · F9 | Guardar y cargar partida |
+| Mover al Ranger y orientarlo | **WASD** y **flechas** |
+| Mirar alrededor sin girar al personaje o al rover | **Ratón** cuando no estés recogiendo hielo. **C** vuelve a centrar la cámara |
+| Elegir herramienta y recoger hielo | **1–6** y **Espacio** |
+| Entrar o salir del rover | **R** una vez desbloqueado. **W/S** para avanzar o retroceder y **A/D** para girar en marcha |
+| Vender o transferir agua | **E** en la estación y **F** para transferir |
+| Comprar mejoras | **Tab** o **K** junto a una máquina. Usa las **flechas**, **Enter** y **Esc** |
+| Consultar contratos | **J** |
+| Construir la red | **G** abre el mapa. **B** alterna entre depósito y trazado. **Clic** o **Espacio** fija la posición |
+| Gestionar bombeo y tratamiento | **P** y **Q** |
+| Ampliar la flota desde la tienda | **F6** elige el modelo y **F7** compra una unidad |
+| Activar o pausar la flota | **O** |
+| Guardar, cargar y salir | **F5**, **F9** y **Alt + F4** |
 
-## La flota del Ranger
+Para comprar otra unidad de un modelo, primero desbloquea el original y conecta el frente 1 con una línea y una bomba. La tienda muestra qué requisito te falta.
 
-<p align="center">
-  <img src="imagenes/rover-y-dron.png" width="100%" alt="Ilustración del rover y el dron avanzando por el hielo marciano al amanecer.">
-  <br><sub>Arte promocional · El rover y el dron al amanecer</sub>
-</p>
+<details>
+<summary>Requisitos, partidas y ayuda de arranque</summary>
 
-En la R29, todos los depósitos tienen diez veces la capacidad de la versión anterior y cuatro niveles adicionales de mejora por tipo. El Ranger puede llevar hasta **240 L**, el rover hasta **8.000 L** y la estación puede almacenar **48.000 L** entre agua cruda y tratada.
+Necesitas Windows de 64 bits, una tarjeta compatible con Direct3D 11, teclado y ratón. El juego incluye el motor y se abre en una ventana de 1920 × 1080 con un límite de 30 FPS. El rendimiento depende del equipo.
 
-**[Descargar Regolith Rangers para Windows](https://github.com/AxierSangroniz/RegolithRangers/releases/download/r29/RegolithRangers-R29-Windows-x64.zip)** · [Comunicar un fallo](https://github.com/AxierSangroniz/RegolithRangers/issues/new)
+Si faltan `MSVCP140.dll` o `VCRUNTIME140.dll`, instala el [redistribuible de Visual C++ x64 de Microsoft](https://aka.ms/vc14/vc_redist.x64.exe).
+
+La R49 guarda tu partida en `%LOCALAPPDATA%\RegolithRangers\R49\Saved`. Usa su propia carpeta de guardado y arranca desde cero. La [R29](https://github.com/AxierSangroniz/RegolithRangers/releases/tag/r29) sigue disponible por separado.
+
+</details>
 
 <details>
 <summary>Integridad de la descarga y condiciones de uso</summary>
 
-Esta es una versión en desarrollo. El ZIP incluye las condiciones de uso en `LEEME.txt` y las atribuciones en `Avisos`.
+Esta prueba está en desarrollo. Encontrarás las condiciones de uso en `LEEME.txt` y las atribuciones en `Avisos`, dentro del ZIP.
 
-**SHA-256 del ZIP de la R29**
+[Descargar el archivo de comprobación SHA-256](https://github.com/AxierSangroniz/RegolithRangers/releases/download/r49/RegolithRangers-R49-Windows-x64.zip.sha256)
 
 ```text
-dde72d4cccf39378d1e7b822b8045a77088425fe6c4cf140efd591e0ba7d49a6
+bd8e769b14c4cafc31e8d5223193a7b750f4fee3d3d2882e5e8d129266264cec
 ```
 
 </details>
+
+**[Descargar Regolith Rangers R49](https://github.com/AxierSangroniz/RegolithRangers/releases/download/r49/RegolithRangers-R49-Windows-x64.zip)** · [Comunicar un fallo](https://github.com/AxierSangroniz/RegolithRangers/issues/new) · [Historial de versiones](https://github.com/AxierSangroniz/RegolithRangers/releases)
