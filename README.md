@@ -1,120 +1,108 @@
 <h1 align="center">Regolith Rangers</h1>
 <p align="center">
-  <strong>Prueba gratuita R49 · Windows x64 · 192 MB</strong><br>
-  <a href="https://github.com/AxierSangroniz/RegolithRangers/releases/download/r49/RegolithRangers-R49-Windows-x64.zip"><strong>Descargar el juego</strong></a> · <a href="#primeros-pasos">Cómo empezar</a> · <a href="#controles">Controles</a> · <a href="https://github.com/AxierSangroniz/RegolithRangers/releases/tag/r49">Ver la versión</a>
+  <strong>Prueba gratuita · R53 A05 · Windows de 64 bits</strong><br>
+  <a href="https://github.com/AxierSangroniz/RegolithRangers/releases/download/r53/RegolithRangers-R53-A05-Windows-x64.zip"><strong>Descargar el juego · ZIP de 205 MB</strong></a> · <a href="#primeros-pasos">Cómo empezar</a> · <a href="#galeria">Ver los GIF</a> · <a href="https://github.com/AxierSangroniz/RegolithRangers/releases/tag/r53">Notas de la versión</a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/AxierSangroniz/RegolithRangers/releases/download/r49/RegolithRangers-R49-Windows-x64.zip"><img src="imagenes/r49/expedicion.png" width="100%" alt="El Ranger, el rover, los dos robots terrestres y el dron ante la estación marciana"></a>
-  <br><sub>Ilustración promocional de la expedición</sub>
+  <a href="https://github.com/AxierSangroniz/RegolithRangers/releases/download/r53/RegolithRangers-R53-A05-Windows-x64.zip"><img src="imagenes/r49/expedicion.png" width="100%" alt="Ilustración del Ranger y su flota frente a la base marciana"></a><br>
+  <sub>Arte de la expedición</sub>
 </p>
 
-**¿Qué harías con los primeros litros de agua de Marte?** Empiezas a pie, con un secador térmico y un depósito de 120 litros. Funde el hielo, vuelve a la estación y vende el agua. Con los primeros créditos puedes mejorar el equipo del Ranger o ahorrar para un rover.
+**Tu primera herramienta es un secador térmico. Tu primer objetivo es volver con agua.** Bajo el hielo de Marte hay un planeta rojo que irás descubriendo pasada a pasada. Vende lo que recojas y elige qué hacer con tus primeros créditos. Puedes mejorar el equipo, ahorrar para el rover o empezar a construir una red de depósitos y tuberías.
 
-En la R49 puedes seguir conduciendo más allá de los primeros 100 metros. Limpia sectores para ganar créditos, coloca tuberías y depósitos donde los necesites y organiza una flota de hasta **100 robots y drones en total**.
-
-## El equipo de la expedición
-
-Diez vistas animadas de los modelos 3D del juego. Pulsa sobre cualquiera para verla en grande.
-
-<table>
-  <tr>
-    <td align="center" width="50%"><a href="imagenes/r49/ranger.gif"><img src="imagenes/r49/ranger.gif" width="100%" alt="El Ranger con traje blanco, protecciones rojas y visor de cristal"></a><br><strong>Ranger</strong><br><sub>A pie, cada pasada deja al descubierto el suelo rojo de Marte.</sub></td>
-    <td align="center" width="50%"><a href="imagenes/r49/rover.gif"><img src="imagenes/r49/rover.gif" width="100%" alt="Rover con cuatro focos y un cabezal de deshielo segmentado"></a><br><strong>Rover</strong><br><sub>Amplía el cabezal delantero para recoger más hielo en cada pasada.</sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="50%"><a href="imagenes/r49/robot-de-barrido.gif"><img src="imagenes/r49/robot-de-barrido.gif" width="100%" alt="Robot de barrido circular visto desde todos los ángulos"></a><br><strong>B1 · Robot de deshielo</strong><br><sub>Sus cepillos trabajan a ras del hielo.</sub></td>
-    <td align="center" width="50%"><a href="imagenes/r49/robot-termico.gif"><img src="imagenes/r49/robot-termico.gif" width="100%" alt="Robot terrestre de cuatro ruedas con rejilla térmica frontal"></a><br><strong>B2 · Robot de aire caliente</strong><br><sub>Recorre el sector con su propio depósito de agua.</sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="50%"><a href="imagenes/r49/dron.gif"><img src="imagenes/r49/dron.gif" width="100%" alt="Dron autónomo con cuatro rotores y emisores de calor"></a><br><strong>Dron térmico</strong><br><sub>Derrite el hielo desde el aire y regresa a descargar.</sub></td>
-    <td align="center" width="50%"><a href="imagenes/r49/red-de-agua.gif"><img src="imagenes/r49/red-de-agua.gif" width="100%" alt="Un depósito conectado a un tramo curvo de tubería"></a><br><strong>Red de agua</strong><br><sub>Elige dónde colocar los depósitos y cómo llevar el agua hasta la base.</sub></td>
-  </tr>
-</table>
-
-## Herramientas del Ranger
-
-Empiezas con el secador térmico. Entre los seis equipos que puedes usar también hay un deshelador de contacto y estas cuatro herramientas.
-
-<table>
-  <tr>
-    <td align="center" width="50%"><a href="imagenes/r49/pistola-termica.gif"><img src="imagenes/r49/pistola-termica.gif" width="100%" alt="Pistola de aire caliente con empuñadura y boquilla circular"></a><br><strong>Pistola de aire caliente</strong><br><sub>Dirige el calor con una boquilla compacta.</sub></td>
-    <td align="center" width="50%"><a href="imagenes/r49/soplador.gif"><img src="imagenes/r49/soplador.gif" width="100%" alt="Soplador térmico de dos asas y boca rectangular"></a><br><strong>Soplador industrial</strong><br><sub>Abre una franja con su salida de aire horizontal.</sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="50%"><a href="imagenes/r49/infrarrojos.gif"><img src="imagenes/r49/infrarrojos.gif" width="100%" alt="Proyector con panel emisor de infrarrojos naranja"></a><br><strong>Proyector infrarrojo</strong><br><sub>Orienta el panel hacia la superficie que quieres fundir.</sub></td>
-    <td align="center" width="50%"><a href="imagenes/r49/bomba-de-calor.gif"><img src="imagenes/r49/bomba-de-calor.gif" width="100%" alt="Bomba de calor con asa superior y salida de calor inferior"></a><br><strong>Bomba de calor portátil</strong><br><sub>La última de las seis herramientas del Ranger.</sub></td>
-  </tr>
-</table>
-
-## Así se juega en la R49
-
-Capturas reales en Unreal Engine. Sigue el recorrido del agua desde el hielo hasta la estación.
-
-<table>
-  <tr>
-    <td align="center" width="50%"><a href="imagenes/r49/calor.jpg"><img src="imagenes/r49/calor.jpg" width="100%" alt="El Ranger funde hielo junto a la tubería con la bomba de calor"></a><br><strong>Trabajo a pie</strong></td>
-    <td align="center" width="50%"><a href="imagenes/r49/cosecha.jpg"><img src="imagenes/r49/cosecha.jpg" width="100%" alt="El cabezal del rover derrite una franja de hielo"></a><br><strong>Recogida con el rover</strong></td>
-  </tr>
-  <tr>
-    <td align="center" width="50%"><a href="imagenes/r49/vuelo.jpg"><img src="imagenes/r49/vuelo.jpg" width="100%" alt="Dron térmico en pleno vuelo sobre el hielo"></a><br><strong>Dron en vuelo</strong></td>
-    <td align="center" width="50%"><a href="imagenes/r49/descarga.jpg"><img src="imagenes/r49/descarga.jpg" width="100%" alt="Robot terrestre junto al depósito exterior de la red de agua"></a><br><strong>Punto de descarga</strong></td>
-  </tr>
-  <tr>
-    <td align="center" width="50%"><a href="imagenes/r49/estacion.jpg"><img src="imagenes/r49/estacion.jpg" width="100%" alt="Vista exterior de la base con sus conexiones y su rampa"></a><br><strong>Estación marciana</strong></td>
-    <td align="center" width="50%"><a href="imagenes/r49/taller.jpg"><img src="imagenes/r49/taller.jpg" width="100%" alt="Máquinas de herramientas, mejoras y flota dentro de la estación"></a><br><strong>Taller de mejoras</strong></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="imagenes/r53/expedicion.gif"><img src="imagenes/r53/expedicion.gif" width="720" alt="El rover sale de la base, el Ranger salta y recoge agua, el dron trabaja y el rover limpia una franja de hielo"></a><br>
+  <sub>Una expedición en diez segundos · Escenas grabadas en la R53 A05</sub>
+</p>
 
 ## Primeros pasos
 
-1. **[Descarga el ZIP para Windows x64](https://github.com/AxierSangroniz/RegolithRangers/releases/download/r49/RegolithRangers-R49-Windows-x64.zip)** y selecciona **Extraer todo**. Los archivos que GitHub llama *Source code* solo contienen la presentación.
-2. Abre **`JUGAR.cmd`** dentro de la carpeta extraída. Deja las carpetas `Engine` y `RegolithRangers` junto al lanzador.
-3. Acércate al hielo con **WASD** y mantén pulsado **Espacio**. La cámara se eleva y se centra al recoger. Al soltar la tecla, recuperas el ángulo anterior.
-4. Vuelve a la estación, pulsa **E** para vender el agua y abre la tienda con **Tab**. También puedes usar **K** junto a una máquina.
-5. Pulsa **F5** antes de salir. Al volver, pulsa **F9** para cargar tu partida.
+1. **[Descarga el ZIP para Windows](https://github.com/AxierSangroniz/RegolithRangers/releases/download/r53/RegolithRangers-R53-A05-Windows-x64.zip)** y elige **Extraer todo** en el Explorador de archivos.
+2. En la carpeta extraída, abre **`JUGAR.cmd`**. Mantén juntos los archivos del juego. Puedes consultar la guía sin conexión con **`GUIA.cmd`**.
+3. Baja por la rampa, apunta al hielo con las flechas y mantén **Espacio**. El contador de agua está arriba a la izquierda.
+4. Vuelve a la estación y pulsa **E** dentro de la base o junto a una toma. Pulsa **Tab** para ver qué puedes comprar. La licencia del rover cuesta **580 créditos**.
+
+**Guarda con F5 antes de salir.** La R53 usa su propia carpeta de guardado y empieza desde cero la primera vez. Las partidas de la R49 se conservan por separado.
+
+<a id="galeria"></a>
+
+## Marte en movimiento
+
+Nueve GIF de partidas reales, con escenas del inicio y de una expedición avanzada. Pulsa en cada imagen para ampliarla.
+
+<table>
+  <tr>
+    <td width="50%" align="center"><a href="imagenes/r53/ranger-andando.gif"><img src="imagenes/r53/ranger-andando.gif" alt="El Ranger baja la rampa y avanza sobre el hielo" width="100%"></a><br><strong>Del hangar al hielo</strong><br><sub>Sal de la estación y busca tu primer sector.</sub></td>
+    <td width="50%" align="center"><a href="imagenes/r53/ranger-saltando.gif"><img src="imagenes/r53/ranger-saltando.gif" alt="Salto hacia delante desde dos ángulos, con la sombra sobre el hielo" width="100%"></a><br><strong>Salto marciano</strong><br><sub>Mantén W y pulsa Mayús izquierda para saltar hacia delante.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="imagenes/r53/base-exterior.gif"><img src="imagenes/r53/base-exterior.gif" alt="Fachada exterior, depósitos, tuberías y acceso principal de la estación" width="100%"></a><br><strong>La estación</strong><br><sub>Sigue las tuberías hasta las tomas de agua de la fachada.</sub></td>
+    <td width="50%" align="center"><a href="imagenes/r53/base-interior.gif"><img src="imagenes/r53/base-interior.gif" alt="Recorrido entre el puesto de herramientas, la pizarra y el puesto de flota" width="100%"></a><br><strong>Dentro de la base</strong><br><sub>Consulta las mejoras entre el taller y el puesto de flota.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="imagenes/r53/rover.gif"><img src="imagenes/r53/rover.gif" alt="Vista alrededor del rover y su cabezal térmico delantero" width="100%"></a><br><strong>Rover de expedición</strong><br><sub>Compra la licencia y acércate al vehículo para subir.</sub></td>
+    <td width="50%" align="center"><a href="imagenes/r53/dron.gif"><img src="imagenes/r53/dron.gif" alt="El dron vuela junto al Ranger y despeja el borde del hielo" width="100%"></a><br><strong>Dron térmico</strong><br><sub>Al llenarse su depósito, vuelve a su base para descargar.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="imagenes/r53/herramienta.gif"><img src="imagenes/r53/herramienta.gif" alt="El Ranger deja un sendero de suelo rojo con la bomba de calor" width="100%"></a><br><strong>Recogida a pie</strong><br><sub>Apunta a una franja helada y vigila el agua que llevas encima.</sub></td>
+    <td width="50%" align="center"><a href="imagenes/r53/recogida.gif"><img src="imagenes/r53/recogida.gif" alt="El rover derrite una franja ancha, gira y acumula agua en su depósito" width="100%"></a><br><strong>Recogida en marcha</strong><br><sub>Gira mientras avanzas y aprovecha todo el ancho del cabezal.</sub></td>
+  </tr>
+</table>
+
+## Qué cambia en la R53
+
+Desde la R49 hemos renovado la base por dentro y por fuera. Ahora puedes colocar depósitos, trazar la tubería por tramos y volver a una junta cercana para cambiar el recorrido. El Ranger estrena marcha y salto hacia delante. La brújula indica el rumbo de la cámara y la dirección de la base.
+
+El nuevo centro de misión reúne las mejoras, la red de agua, los contratos, la flota, las opciones de lectura y el manual. [Ver la tienda y sus requisitos a tamaño completo](imagenes/r53/tienda.png).
+
+<table>
+  <tr>
+    <td width="50%" align="center"><a href="imagenes/r53/pausa.png"><img src="imagenes/r53/pausa.png" alt="Menú de pausa con seis apartados y la opción de reanudar" width="100%"></a><br><strong>Centro de misión</strong><br><sub>Pulsa Esc para ver las opciones de la expedición.</sub></td>
+    <td width="50%" align="center"><a href="imagenes/r53/manual.png"><img src="imagenes/r53/manual.png" alt="Ayuda contextual de la tienda y sus controles" width="100%"></a><br><strong>Manual de campo</strong><br><sub>Pulsa F1 para consultar los controles sin salir del juego.</sub></td>
+  </tr>
+</table>
 
 ## Controles
 
-| Acción | Teclas |
+| Para… | Usa… |
 | --- | --- |
-| Mover al Ranger y orientarlo | **WASD** y **flechas** |
-| Mirar alrededor sin girar al personaje o al rover | **Ratón** cuando no estés recogiendo hielo. **C** vuelve a centrar la cámara |
-| Elegir herramienta y recoger hielo | **1–6** y **Espacio** |
-| Entrar o salir del rover | **R** una vez desbloqueado. **W/S** para avanzar o retroceder y **A/D** para girar en marcha |
-| Vender o transferir agua | **E** en la estación y **F** para transferir |
-| Comprar mejoras | **Tab** o **K** junto a una máquina. Usa las **flechas**, **Enter** y **Esc** |
-| Consultar contratos | **J** |
-| Construir la red | **G** abre el mapa. **B** alterna entre depósito y trazado. **Clic** o **Espacio** fija la posición |
-| Gestionar bombeo y tratamiento | **P** y **Q** |
-| Ampliar la flota desde la tienda | **F6** elige el modelo y **F7** compra una unidad |
-| Activar o pausar la flota | **O** |
-| Guardar, cargar y salir | **F5**, **F9** y **Alt + F4** |
+| Moverte y orientarte | **WASD** y **flechas** |
+| Mirar alrededor mientras exploras | **Ratón** para girar e inclinar la cámara, **C** para centrarla |
+| Saltar a pie | **Mayús izquierda**. Mantén **W** al despegar para avanzar |
+| Elegir herramienta y fundir hielo | **1–6** para elegir, **Espacio** o **clic izquierdo** para aplicar calor |
+| Entrar o salir del rover | **R** junto al vehículo desbloqueado. Conduce con **W/S** y gira con **A/D** en marcha |
+| Vender agua | **E** en la estación. Con el rover, detente con el frontal junto a una toma exterior |
+| Comprar una mejora | **Tab** abre la tienda, **flechas** eligen familia y producto, **Enter** confirma la compra |
+| Construir la red | **G** abre el editor, **B** cambia entre depósito y tubería. Consulta **F1** para editar juntas |
+| Ampliar la flota | En la tienda, **F6** elige el modelo y **F7** compra una unidad. **O** activa o pausa la flota |
+| Consultar el manual o pausar | **F1** para la ayuda, **Esc** para el centro de misión durante la exploración |
+| Regresar a pie, guardar o cargar | **Inicio** para volver a la entrada, **F5** para guardar, **F9** para cargar |
 
-Para comprar otra unidad de un modelo, primero desbloquea el original y conecta el frente 1 con una línea y una bomba. La tienda muestra qué requisito te falta.
+Para comprar unidades adicionales, desbloquea el modelo original y conecta el primer frente de trabajo a la estación. La flota admite hasta **100 unidades** entre robots terrestres y drones.
 
 <details>
-<summary>Requisitos, partidas y ayuda de arranque</summary>
+<summary>Requisitos, partidas y solución de problemas</summary>
 
-Necesitas Windows de 64 bits, una tarjeta compatible con Direct3D 11, teclado y ratón. El juego incluye el motor y se abre en una ventana de 1920 × 1080 con un límite de 30 FPS. El rendimiento depende del equipo.
+Necesitas Windows de 64 bits, gráficos compatibles con Direct3D 11, teclado y ratón. El juego incluye el motor y arranca en una ventana de 1920 × 1080 con un límite de 30 FPS. El rendimiento depende del equipo.
 
-Si faltan `MSVCP140.dll` o `VCRUNTIME140.dll`, instala el [redistribuible de Visual C++ x64 de Microsoft](https://aka.ms/vc14/vc_redist.x64.exe).
+Si Windows indica que falta `MSVCP140.dll` o `VCRUNTIME140.dll`, instala el [redistribuible de Visual C++ x64 de Microsoft](https://aka.ms/vc14/vc_redist.x64.exe).
 
-La R49 guarda tu partida en `%LOCALAPPDATA%\RegolithRangers\R49\Saved`. Usa su propia carpeta de guardado y arranca desde cero. La [R29](https://github.com/AxierSangroniz/RegolithRangers/releases/tag/r29) sigue disponible por separado.
+La partida y los ajustes de esta versión están en `%LOCALAPPDATA%\RegolithRangers\R53\Saved`. El archivo que necesitas para jugar es el ZIP de Windows indicado arriba. Las descargas de código fuente de GitHub contienen la presentación y las imágenes.
 
 </details>
 
 <details>
 <summary>Integridad de la descarga y condiciones de uso</summary>
 
-Esta prueba está en desarrollo. Encontrarás las condiciones de uso en `LEEME.txt` y las atribuciones en `Avisos`, dentro del ZIP.
+La prueba está en desarrollo. Encontrarás las condiciones de uso en `LEEME.txt` y las atribuciones en `Avisos`, dentro del ZIP.
 
-[Descargar el archivo de comprobación SHA-256](https://github.com/AxierSangroniz/RegolithRangers/releases/download/r49/RegolithRangers-R49-Windows-x64.zip.sha256)
+[Archivo de verificación SHA-256](https://github.com/AxierSangroniz/RegolithRangers/releases/download/r53/RegolithRangers-R53-A05-Windows-x64.zip.sha256)
 
 ```text
-bd8e769b14c4cafc31e8d5223193a7b750f4fee3d3d2882e5e8d129266264cec
+ac069bd4d3c878731036272b721e536716fa96167c69258da5123bd4b7babd89
 ```
 
 </details>
 
-**[Descargar Regolith Rangers R49](https://github.com/AxierSangroniz/RegolithRangers/releases/download/r49/RegolithRangers-R49-Windows-x64.zip)** · [Comunicar un fallo](https://github.com/AxierSangroniz/RegolithRangers/issues/new) · [Historial de versiones](https://github.com/AxierSangroniz/RegolithRangers/releases)
+**[Descargar la R53 para Windows](https://github.com/AxierSangroniz/RegolithRangers/releases/download/r53/RegolithRangers-R53-A05-Windows-x64.zip)** · [Comunicar un fallo](https://github.com/AxierSangroniz/RegolithRangers/issues/new) · [Galería de la R49](https://github.com/AxierSangroniz/RegolithRangers/tree/r49#el-equipo-de-la-expedici%C3%B3n) · [Versiones anteriores](https://github.com/AxierSangroniz/RegolithRangers/releases)
